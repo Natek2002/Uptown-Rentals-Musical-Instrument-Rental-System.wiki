@@ -1,11 +1,11 @@
-# 🎸 Uptown Rentals Musical Instrument Rental System
+# Uptown Rentals Musical Instrument Rental System
 
 Welcome to the official wiki for the Uptown Rentals Musical Instrument Rental System project!  
 This system simulates a real-world instrument rental business and was developed as part of a database management course using MySQL.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 - **Course:** BUS 440 – Database Management  
 - **University:** North Carolina State University  
@@ -14,7 +14,7 @@ This system simulates a real-world instrument rental business and was developed 
 
 ---
 
-## 🧩 Key Features
+## Key Features
 
 - Designed a relational database from scratch using MySQL Workbench
 - Built an Enhanced Entity-Relationship (EER) diagram to represent relationships between entities
@@ -23,7 +23,7 @@ This system simulates a real-world instrument rental business and was developed 
 
 ---
 
-## 🗃️ Database Tables
+## Database Tables
 
 The system includes the following main tables:
 
@@ -40,7 +40,7 @@ Each table is properly linked using primary and foreign keys to ensure referenti
 
 ---
 
-## 🧠 Sample SQL Queries
+## Sample SQL Queries
 
 Here are some of the business problems solved using SQL:
 
